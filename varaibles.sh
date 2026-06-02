@@ -1,0 +1,2 @@
+name=" priyanka"
+location="pune"
